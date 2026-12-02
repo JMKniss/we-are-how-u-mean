@@ -1,12 +1,12 @@
 season,week,kind,position,team_id,opp_id,pick_id,player_id,player_name,projected
-2026,12,matchup,,1,4.0,1.0,,,
-2026,12,player,QB,2,,,14880.0,Kirk Cousins,
-2026,12,matchup,,2,8.0,2.0,,,
-2026,12,player,TE,4,,,4723086.0,Colston Loveland,8.28
-2026,12,player,K,6,,,2985659.0,Wil Lutz,4.55
-2026,12,player,RB,6,,,4685382.0,Omarion Hampton,12.78
-2026,12,matchup,,6,3.0,6.0,,,
-2026,12,player,WR,7,,,4248528.0,Christian Watson,11.24
-2026,12,matchup,,7,10.0,7.0,,,
-2026,12,player,FLEX,9,,,4870653.0,KC Concepcion,9.68
-2026,12,matchup,,9,5.0,9.0,,,
+2026,13,player,K,1,,,2971573.0,Ka'imi Fairbairn,5.65
+2026,13,matchup,,1,8.0,1.0,,,
+2026,13,player,WR,2,,,4426502.0,Drake London,12.43
+2026,13,matchup,,2,9.0,2.0,,,
+2026,13,player,QB,4,,,4431611.0,Caleb Williams,15.23
+2026,13,player,RB,6,,,4575131.0,Jacory Croskey-Merritt,11.6
+2026,13,matchup,,6,5.0,6.0,,,
+2026,13,matchup,,7,4.0,7.0,,,
+2026,13,player,FLEX,8,,,3915416.0,DJ Moore,11.32
+2026,13,player,TE,10,,,3040151.0,George Kittle,11.39
+2026,13,matchup,,10,3.0,10.0,,,

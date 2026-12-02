@@ -27637,3 +27637,188 @@ season,week,team_id,team_name,player_id,player_name,position,slot,points,project
 2026,11,10,Brock,4685472,Tetairoa McMillan,WR,WR,16.1,11.63,True,False,148.3,119.32,CAR,-1.0
 2026,11,10,Brock,4890973,Ashton Jeanty,RB,RB,25.4,11.89,True,False,148.3,119.32,LV,-1.0
 2026,11,10,Brock,5083076,Harold Fannin Jr.,TE,BE,0.0,0.0,False,True,148.3,119.32,CLE,-1.0
+2026,12,1,Rapidash to the Endzone,-16027,Buccaneers D/ST,D/ST,D/ST,1.0,6.88,True,False,84.64,112.78,TB,-1.0
+2026,12,1,Rapidash to the Endzone,-16012,Chiefs D/ST,D/ST,BE,9.0,6.73,False,True,84.64,112.78,KC,-1.0
+2026,12,1,Rapidash to the Endzone,2573401,Tyler Higbee,TE,TE,1.9,5.83,True,False,84.64,112.78,LAR,-1.0
+2026,12,1,Rapidash to the Endzone,2971573,Ka'imi Fairbairn,K,K,9.0,6.3,True,False,84.64,112.78,HOU,-1.0
+2026,12,1,Rapidash to the Endzone,3918298,Josh Allen,QB,QB,3.54,17.78,True,False,84.64,112.78,BUF,-1.0
+2026,12,1,Rapidash to the Endzone,4430878,Jaxon Smith-Njigba,WR,WR,23.3,17.12,True,False,84.64,112.78,SEA,-1.0
+2026,12,1,Rapidash to the Endzone,4431268,Chimere Dike,WR,BE,5.9,5.62,False,True,84.64,112.78,TEN,-1.0
+2026,12,1,Rapidash to the Endzone,4432620,Parker Washington,WR,BE,0.0,0.0,False,True,84.64,112.78,JAX,-1.0
+2026,12,1,Rapidash to the Endzone,4567048,Kenneth Walker III,RB,IR,0.0,0.0,False,False,84.64,112.78,KC,-1.0
+2026,12,1,Rapidash to the Endzone,4567750,Emeka Egbuka,WR,RB/WR/TE,16.9,8.64,True,False,84.64,112.78,TB,-1.0
+2026,12,1,Rapidash to the Endzone,4569987,Jaylen Warren,RB,RB,5.1,13.0,True,False,84.64,112.78,PIT,-1.0
+2026,12,1,Rapidash to the Endzone,4678008,Jonathon Brooks,RB,IR,0.0,0.0,False,False,84.64,112.78,CAR,-1.0
+2026,12,1,Rapidash to the Endzone,4686612,Tre' Harris,WR,BE,8.7,5.15,False,True,84.64,112.78,LAC,-1.0
+2026,12,1,Rapidash to the Endzone,4696044,Kaelon Black,RB,BE,0.6,5.9,False,True,84.64,112.78,SF,-1.0
+2026,12,1,Rapidash to the Endzone,4701936,Matthew Golden,WR,WR,4.4,12.97,True,False,84.64,112.78,GB,-1.0
+2026,12,1,Rapidash to the Endzone,4702555,Jonah Coleman,RB,RB,11.2,14.15,True,False,84.64,112.78,DEN,-1.0
+2026,12,1,Rapidash to the Endzone,4832800,Denzel Boston,WR,BE,0.0,0.0,False,True,84.64,112.78,CLE,-1.0
+2026,12,1,Rapidash to the Endzone,4879194,Josh Cameron,WR,RB/WR/TE,8.3,10.11,True,False,84.64,112.78,JAX,-1.0
+2026,12,1,Rapidash to the Endzone,4912274,Sione Vaki,RB,BE,2.5,3.79,False,True,84.64,112.78,DET,-1.0
+2026,12,2,Machampionship Bound,-16019,Giants D/ST,D/ST,D/ST,7.0,7.36,True,False,137.72,126.06,NYG,-1.0
+2026,12,2,Machampionship Bound,3117251,Christian McCaffrey,RB,RB,16.6,16.03,True,False,137.72,126.06,SF,-1.0
+2026,12,2,Machampionship Bound,3917232,Tyler Bass,K,K,6.0,5.9,True,False,137.72,126.06,BUF,-1.0
+2026,12,2,Machampionship Bound,4360310,Trevor Lawrence,QB,QB,16.42,23.02,True,False,137.72,126.06,JAX,-1.0
+2026,12,2,Machampionship Bound,4360438,Brandon Aiyuk,WR,BE,0.0,0.0,False,True,137.72,126.06,None,-1.0
+2026,12,2,Machampionship Bound,4360635,Chig Okonkwo,TE,BE,4.8,7.46,False,True,137.72,126.06,WSH,-1.0
+2026,12,2,Machampionship Bound,4360689,Tyler Shough,QB,BE,13.22,13.28,False,True,137.72,126.06,NO,-1.0
+2026,12,2,Machampionship Bound,4361307,Trey McBride,TE,TE,15.7,11.06,True,False,137.72,126.06,ARI,-1.0
+2026,12,2,Machampionship Bound,4361370,Chris Olave,WR,WR,16.4,10.83,True,False,137.72,126.06,NO,-1.0
+2026,12,2,Machampionship Bound,4362619,Chris Rodriguez Jr.,RB,RB/WR/TE,21.8,15.2,True,False,137.72,126.06,JAX,-1.0
+2026,12,2,Machampionship Bound,4426502,Drake London,WR,WR,13.8,11.4,True,False,137.72,126.06,ATL,-1.0
+2026,12,2,Machampionship Bound,4612826,Ladd McConkey,WR,BE,4.8,9.61,False,True,137.72,126.06,LAC,-1.0
+2026,12,2,Machampionship Bound,4686658,Mike Washington Jr.,RB,BE,1.9,7.15,False,True,137.72,126.06,LV,-1.0
+2026,12,2,Machampionship Bound,4688813,Josh Downs,WR,BE,1.8,6.67,False,True,137.72,126.06,KC,-1.0
+2026,12,2,Machampionship Bound,4710714,De'Zhaun Stribling,WR,IR,0.0,0.0,False,False,137.72,126.06,SF,-1.0
+2026,12,2,Machampionship Bound,4832955,Emmett Johnson,RB,RB,17.6,16.26,True,False,137.72,126.06,KC,-1.0
+2026,12,2,Machampionship Bound,4869645,Caleb Douglas,WR,RB/WR/TE,6.4,9.0,True,False,137.72,126.06,MIA,-1.0
+2026,12,2,Machampionship Bound,4882093,Bhayshul Tuten,RB,IR,0.0,0.0,False,False,137.72,126.06,JAX,-1.0
+2026,12,2,Machampionship Bound,5083754,Ryan Flournoy,WR,BE,0.0,6.54,False,True,137.72,126.06,DAL,-1.0
+2026,12,3,Nine tails is hot,-16026,Seahawks D/ST,D/ST,BE,3.0,6.46,False,True,109.46,115.41,SEA,-1.0
+2026,12,3,Nine tails is hot,-16020,Jets D/ST,D/ST,D/ST,12.0,7.25,True,False,109.46,115.41,NYJ,-1.0
+2026,12,3,Nine tails is hot,3046439,Hunter Henry,TE,BE,6.3,5.55,False,True,109.46,115.41,NE,-1.0
+2026,12,3,Nine tails is hot,3054850,Alvin Kamara,RB,BE,1.8,5.16,False,True,109.46,115.41,NO,-1.0
+2026,12,3,Nine tails is hot,3139477,Patrick Mahomes,QB,QB,5.16,17.04,True,False,109.46,115.41,KC,-1.0
+2026,12,3,Nine tails is hot,3929630,Saquon Barkley,RB,RB,0.7,13.48,True,False,109.46,115.41,PHI,-1.0
+2026,12,3,Nine tails is hot,4241389,CeeDee Lamb,WR,WR,16.9,16.94,True,False,109.46,115.41,DAL,-1.0
+2026,12,3,Nine tails is hot,4371733,Kenny Gainwell,RB,BE,4.3,7.99,False,True,109.46,115.41,TB,-1.0
+2026,12,3,Nine tails is hot,4373626,Tyler Allgeier,RB,BE,16.1,7.33,False,True,109.46,115.41,ARI,-1.0
+2026,12,3,Nine tails is hot,4427095,DeMario Douglas,WR,BE,3.0,7.15,False,True,109.46,115.41,NE,-1.0
+2026,12,3,Nine tails is hot,4427366,Breece Hall,RB,RB,2.3,12.19,True,False,109.46,115.41,NYJ,-1.0
+2026,12,3,Nine tails is hot,4430027,Sam LaPorta,TE,TE,12.4,8.91,True,False,109.46,115.41,DET,-1.0
+2026,12,3,Nine tails is hot,4431299,Rome Odunze,WR,RB/WR/TE,23.7,8.97,True,False,109.46,115.41,CHI,-1.0
+2026,12,3,Nine tails is hot,4595348,Malik Nabers,WR,RB/WR/TE,8.7,13.45,True,False,109.46,115.41,NYG,-1.0
+2026,12,3,Nine tails is hot,4685702,Quinshon Judkins,RB,BE,7.6,14.91,False,True,109.46,115.41,CLE,-1.0
+2026,12,3,Nine tails is hot,4686361,Cam Little,K,K,9.5,8.01,True,False,109.46,115.41,JAX,-1.0
+2026,12,3,Nine tails is hot,4871023,Carnell Tate,WR,WR,18.1,9.17,True,False,109.46,115.41,TEN,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,-16008,Lions D/ST,D/ST,D/ST,7.0,6.4,True,False,133.64,116.15,DET,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,2976212,Stefon Diggs,WR,RB/WR/TE,10.1,10.54,True,False,133.64,116.15,WSH,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,3116365,Mark Andrews,TE,BE,3.0,5.07,False,True,133.64,116.15,BAL,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4038441,Justice Hill,RB,RB,13.5,7.75,True,False,133.64,116.15,BAL,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4047365,Josh Jacobs,RB,BE,0.0,0.0,False,True,133.64,116.15,GB,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4241416,Chuba Hubbard,RB,RB,42.0,15.91,True,False,133.64,116.15,CAR,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4262921,Justin Jefferson,WR,WR,11.4,16.75,True,False,133.64,116.15,MIN,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4361411,Pat Freiermuth,TE,BE,0.6,5.87,False,True,133.64,116.15,PIT,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4426354,George Pickens,WR,WR,9.2,12.54,True,False,133.64,116.15,DAL,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4431611,Caleb Williams,QB,BE,24.3,15.63,False,True,133.64,116.15,CHI,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4432577,C.J. Stroud,QB,QB,23.54,21.16,True,False,133.64,116.15,HOU,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4432708,Marvin Harrison Jr.,WR,BE,14.3,7.09,False,True,133.64,116.15,HOU,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4432773,Brian Thomas Jr.,WR,BE,1.2,10.22,False,True,133.64,116.15,JAX,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4568490,RJ Harvey,RB,IR,0.0,0.0,False,False,133.64,116.15,DEN,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4569618,Garrett Wilson,WR,RB/WR/TE,9.4,11.54,True,False,133.64,116.15,NYJ,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4571557,Spencer Shrader,K,K,8.5,5.3,True,False,133.64,116.15,IND,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4723086,Colston Loveland,TE,TE,-1.0,8.26,True,False,133.64,116.15,CHI,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4870808,Jeremiyah Love,RB,IR,0.0,0.0,False,False,133.64,116.15,ARI,-1.0
+2026,12,4,Pickenschuuuuuuuuuu,4887558,Emanuel Wilson,RB,BE,0.0,0.0,False,True,133.64,116.15,SEA,-1.0
+2026,12,5,This isnt my final Eveelotution,-16007,Broncos D/ST,D/ST,D/ST,7.0,6.97,True,False,106.76,95.18,DEN,-1.0
+2026,12,5,This isnt my final Eveelotution,3116164,Mike Gesicki,TE,TE,1.6,8.0,True,False,106.76,95.18,CIN,-1.0
+2026,12,5,This isnt my final Eveelotution,3116389,Samaje Perine,RB,RB/WR/TE,6.4,8.03,True,False,106.76,95.18,CIN,-1.0
+2026,12,5,This isnt my final Eveelotution,3128429,Courtland Sutton,WR,BE,0.9,5.81,False,True,106.76,95.18,DEN,-1.0
+2026,12,5,This isnt my final Eveelotution,3916387,Lamar Jackson,QB,IR,0.0,0.0,False,False,106.76,95.18,BAL,-1.0
+2026,12,5,This isnt my final Eveelotution,4242335,Jonathan Taylor,RB,RB,31.4,12.89,True,False,106.76,95.18,IND,-1.0
+2026,12,5,This isnt my final Eveelotution,4360797,Tutu Atwell,WR,BE,0.0,5.35,False,True,106.76,95.18,LAR,-1.0
+2026,12,5,This isnt my final Eveelotution,4361579,Javonte Williams,RB,RB,31.8,15.8,True,False,106.76,95.18,DAL,-1.0
+2026,12,5,This isnt my final Eveelotution,4366031,Tank Dell,WR,WR,8.4,8.72,True,False,106.76,95.18,HOU,-1.0
+2026,12,5,This isnt my final Eveelotution,4426338,Bo Nix,QB,BE,1.46,12.41,False,True,106.76,95.18,DEN,-1.0
+2026,12,5,This isnt my final Eveelotution,4428718,Tre Tucker,WR,BE,2.9,6.93,False,True,106.76,95.18,LV,-1.0
+2026,12,5,This isnt my final Eveelotution,4429059,Woody Marks,RB,BE,6.8,7.56,False,True,106.76,95.18,HOU,-1.0
+2026,12,5,This isnt my final Eveelotution,4567104,Will Reichard,K,K,4.0,6.6,True,False,106.76,95.18,MIN,-1.0
+2026,12,5,This isnt my final Eveelotution,4567156,Treylon Burks,WR,WR,2.3,6.47,True,False,106.76,95.18,WSH,-1.0
+2026,12,5,This isnt my final Eveelotution,4572680,Tucker Kraft,TE,RB/WR/TE,1.9,6.78,True,False,106.76,95.18,GB,-1.0
+2026,12,5,This isnt my final Eveelotution,4686468,Seth McGowan,RB,IR,0.0,0.0,False,False,106.76,95.18,IND,-1.0
+2026,12,5,This isnt my final Eveelotution,4695883,Jalen Coker,WR,BE,25.2,7.43,False,True,106.76,95.18,CAR,-1.0
+2026,12,5,This isnt my final Eveelotution,4723820,Omar Cooper Jr.,WR,BE,0.0,0.0,False,True,106.76,95.18,NYJ,-1.0
+2026,12,5,This isnt my final Eveelotution,4837248,Fernando Mendoza,QB,QB,11.96,14.92,True,False,106.76,95.18,LV,-1.0
+2026,12,6,GottaCatchaBall,-16014,Rams D/ST,D/ST,D/ST,10.0,8.29,True,False,152.64,108.34,LAR,-1.0
+2026,12,6,GottaCatchaBall,-16003,Bears D/ST,D/ST,BE,2.0,6.1,False,True,152.64,108.34,CHI,-1.0
+2026,12,6,GottaCatchaBall,15818,Keenan Allen,WR,BE,2.3,4.58,False,True,152.64,108.34,SF,-1.0
+2026,12,6,GottaCatchaBall,2473037,Jason Myers,K,K,4.0,4.4,True,False,152.64,108.34,SEA,-1.0
+2026,12,6,GottaCatchaBall,2985659,Wil Lutz,K,BE,1.0,3.78,False,True,152.64,108.34,DEN,-1.0
+2026,12,6,GottaCatchaBall,3915511,Joe Burrow,QB,QB,19.14,22.17,True,False,152.64,108.34,CIN,-1.0
+2026,12,6,GottaCatchaBall,4036133,T.J. Hockenson,TE,TE,15.8,8.6,True,False,152.64,108.34,MIN,-1.0
+2026,12,6,GottaCatchaBall,4038815,Rico Dowdle,RB,BE,5.9,7.38,False,True,152.64,108.34,PIT,-1.0
+2026,12,6,GottaCatchaBall,4239993,Tee Higgins,WR,WR,0.0,0.0,True,False,152.64,108.34,CIN,-1.0
+2026,12,6,GottaCatchaBall,4241478,DeVonta Smith,WR,RB/WR/TE,37.5,11.54,True,False,152.64,108.34,PHI,-1.0
+2026,12,6,GottaCatchaBall,4361432,Romeo Doubs,WR,IR,0.0,0.0,False,False,152.64,108.34,NE,-1.0
+2026,12,6,GottaCatchaBall,4374302,Amon-Ra St. Brown,WR,WR,18.1,14.47,True,False,152.64,108.34,DET,-1.0
+2026,12,6,GottaCatchaBall,4385690,Dalton Kincaid,TE,BE,2.3,6.49,False,True,152.64,108.34,BUF,-1.0
+2026,12,6,GottaCatchaBall,4430737,Kyren Williams,RB,RB,14.5,15.36,True,False,152.64,108.34,LAR,-1.0
+2026,12,6,GottaCatchaBall,4432710,TreVeyon Henderson,RB,IR,0.0,0.0,False,False,152.64,108.34,NE,-1.0
+2026,12,6,GottaCatchaBall,4575131,Jacory Croskey-Merritt,RB,RB/WR/TE,14.7,10.66,True,False,152.64,108.34,WSH,-1.0
+2026,12,6,GottaCatchaBall,4685382,Omarion Hampton,RB,RB,18.9,12.85,True,False,152.64,108.34,LAC,-1.0
+2026,12,6,GottaCatchaBall,4685512,Jadarian Price,RB,BE,3.9,6.84,False,True,152.64,108.34,SEA,-1.0
+2026,12,6,GottaCatchaBall,5081397,Dylan Sampson,RB,BE,4.6,9.73,False,True,152.64,108.34,CLE,-1.0
+2026,12,7,J’Diglett Morgoones,-16028,Commanders D/ST,D/ST,D/ST,19.0,8.0,True,False,204.94,128.18,WSH,-1.0
+2026,12,7,J’Diglett Morgoones,-16005,Browns D/ST,D/ST,BE,7.0,7.3,False,True,204.94,128.18,CLE,-1.0
+2026,12,7,J’Diglett Morgoones,2577417,Dak Prescott,QB,QB,25.54,19.39,True,False,204.94,128.18,DAL,-1.0
+2026,12,7,J’Diglett Morgoones,3953687,Brandon Aubrey,K,K,6.5,6.59,True,False,204.94,128.18,DAL,-1.0
+2026,12,7,J’Diglett Morgoones,4248528,Christian Watson,WR,WR,14.5,10.72,True,False,204.94,128.18,GB,-1.0
+2026,12,7,J’Diglett Morgoones,4258173,Nico Collins,WR,WR,13.2,12.84,True,False,204.94,128.18,HOU,-1.0
+2026,12,7,J’Diglett Morgoones,4259545,D'Andre Swift,RB,RB/WR/TE,25.7,12.77,True,False,204.94,128.18,CHI,-1.0
+2026,12,7,J’Diglett Morgoones,4372016,Jaylen Waddle,WR,BE,7.8,7.7,False,True,204.94,128.18,DEN,-1.0
+2026,12,7,J’Diglett Morgoones,4379399,James Cook III,RB,RB/WR/TE,19.0,13.41,True,False,204.94,128.18,BUF,-1.0
+2026,12,7,J’Diglett Morgoones,4426348,Jayden Daniels,QB,BE,7.1,21.74,False,True,204.94,128.18,WSH,-1.0
+2026,12,7,J’Diglett Morgoones,4429096,Blake Corum,RB,RB,27.5,13.1,True,False,204.94,128.18,LAR,-1.0
+2026,12,7,J’Diglett Morgoones,4429795,Jahmyr Gibbs,RB,RB,45.7,23.85,True,False,204.94,128.18,DET,-1.0
+2026,12,7,J’Diglett Morgoones,4430539,Brenton Strange,TE,TE,8.3,7.51,True,False,204.94,128.18,JAX,-1.0
+2026,12,7,J’Diglett Morgoones,4432665,Brock Bowers,TE,BE,0.0,0.0,False,True,204.94,128.18,LV,-1.0
+2026,12,7,J’Diglett Morgoones,4685278,Luther Burden III,WR,BE,6.0,10.4,False,True,204.94,128.18,CHI,-1.0
+2026,12,7,J’Diglett Morgoones,4880281,Jordyn Tyson,WR,BE,5.3,7.5,False,True,204.94,128.18,NO,-1.0
+2026,12,7,J’Diglett Morgoones,5081432,Antonio Williams,WR,BE,5.2,9.46,False,True,204.94,128.18,WSH,-1.0
+2026,12,8,Team Rocket,-16025,49ers D/ST,D/ST,D/ST,14.0,7.82,True,False,115.64,106.86,SF,-1.0
+2026,12,8,Team Rocket,14880,Kirk Cousins,QB,QB,9.24,17.14,True,False,115.64,106.86,MIN,-1.0
+2026,12,8,Team Rocket,15847,Travis Kelce,TE,TE,9.1,9.23,True,False,115.64,106.86,KC,-1.0
+2026,12,8,Team Rocket,3043078,Derrick Henry,RB,RB/WR/TE,9.1,13.29,True,False,115.64,106.86,BAL,-1.0
+2026,12,8,Team Rocket,3126486,Deebo Samuel Sr.,WR,BE,13.9,8.35,False,True,115.64,106.86,SF,-1.0
+2026,12,8,Team Rocket,3915416,DJ Moore,WR,RB/WR/TE,2.5,10.28,True,False,115.64,106.86,BUF,-1.0
+2026,12,8,Team Rocket,4035538,David Montgomery,RB,BE,5.9,10.42,False,True,115.64,106.86,HOU,-1.0
+2026,12,8,Team Rocket,4047650,DK Metcalf,WR,BE,11.1,8.04,False,True,115.64,106.86,PIT,-1.0
+2026,12,8,Team Rocket,4241985,J.K. Dobbins,RB,IR,0.0,0.0,False,False,115.64,106.86,DEN,-1.0
+2026,12,8,Team Rocket,4360234,Evan McPherson,K,K,4.0,5.71,True,False,115.64,106.86,CIN,-1.0
+2026,12,8,Team Rocket,4426388,Jameson Williams,WR,WR,11.0,10.36,True,False,115.64,106.86,DET,-1.0
+2026,12,8,Team Rocket,4428331,Rashee Rice,WR,WR,2.9,8.54,True,False,115.64,106.86,KC,-1.0
+2026,12,8,Team Rocket,4429205,Jordan Addison,WR,IR,0.0,0.0,False,False,115.64,106.86,MIN,-1.0
+2026,12,8,Team Rocket,4569173,Rhamondre Stevenson,RB,RB,39.0,11.52,True,False,115.64,106.86,NE,-1.0
+2026,12,8,Team Rocket,4603186,Jack Bech,WR,BE,0.8,6.23,False,True,115.64,106.86,LV,-1.0
+2026,12,8,Team Rocket,4608686,Kyle Monangai,RB,BE,15.4,7.25,False,True,115.64,106.86,CHI,-1.0
+2026,12,8,Team Rocket,4685247,Braelon Allen,RB,BE,7.9,7.57,False,True,115.64,106.86,NYJ,-1.0
+2026,12,8,Team Rocket,4710855,Konata Mumpfield,WR,BE,8.9,6.89,False,True,115.64,106.86,LAR,-1.0
+2026,12,8,Team Rocket,4711533,Ollie Gordon II,RB,RB,14.8,12.97,True,False,115.64,106.86,MIA,-1.0
+2026,12,9,Who's That Puka-mon??,-16023,Steelers D/ST,D/ST,D/ST,23.0,7.06,True,False,79.62,113.44,PIT,-1.0
+2026,12,9,Who's That Puka-mon??,16800,Davante Adams,WR,IR,0.0,0.0,False,False,79.62,113.44,LAR,-1.0
+2026,12,9,Who's That Puka-mon??,3042519,Aaron Jones Sr.,RB,BE,12.5,9.32,False,True,79.62,113.44,MIN,-1.0
+2026,12,9,Who's That Puka-mon??,3150744,Chase McLaughlin,K,K,0.0,5.82,True,False,79.62,113.44,TB,-1.0
+2026,12,9,Who's That Puka-mon??,4036378,Jordan Love,QB,QB,8.62,11.97,True,False,79.62,113.44,GB,-1.0
+2026,12,9,Who's That Puka-mon??,4239996,Travis Etienne Jr.,RB,RB/WR/TE,9.4,9.83,True,False,79.62,113.44,NO,-1.0
+2026,12,9,Who's That Puka-mon??,4360569,Jordan Mason,RB,BE,13.0,10.9,False,True,79.62,113.44,MIN,-1.0
+2026,12,9,Who's That Puka-mon??,4361050,Isaiah Likely,TE,TE,3.5,9.84,True,False,79.62,113.44,NYG,-1.0
+2026,12,9,Who's That Puka-mon??,4362238,Chase Brown,RB,RB,3.5,13.95,True,False,79.62,113.44,CIN,-1.0
+2026,12,9,Who's That Puka-mon??,4362628,Ja'Marr Chase,WR,WR,2.0,19.56,True,False,79.62,113.44,CIN,-1.0
+2026,12,9,Who's That Puka-mon??,4426515,Puka Nacua,WR,IR,0.0,0.0,False,False,79.62,113.44,LAR,-1.0
+2026,12,9,Who's That Puka-mon??,4431459,Tyler Warren,TE,BE,9.3,5.79,False,True,79.62,113.44,IND,-1.0
+2026,12,9,Who's That Puka-mon??,4431492,Roman Wilson,WR,BE,4.2,5.31,False,True,79.62,113.44,PIT,-1.0
+2026,12,9,Who's That Puka-mon??,4597500,Adonai Mitchell,WR,RB/WR/TE,14.0,9.25,True,False,79.62,113.44,NYJ,-1.0
+2026,12,9,Who's That Puka-mon??,4682648,Malachi Fields,WR,BE,22.0,5.74,False,True,79.62,113.44,NYG,-1.0
+2026,12,9,Who's That Puka-mon??,4685720,Bryce Young,QB,BE,20.16,13.94,False,True,79.62,113.44,CAR,-1.0
+2026,12,9,Who's That Puka-mon??,4686422,Xavier Hutchinson,WR,BE,1.6,8.18,False,True,79.62,113.44,HOU,-1.0
+2026,12,9,Who's That Puka-mon??,4696981,Cam Skattebo,RB,RB,6.8,15.89,True,False,79.62,113.44,NYG,-1.0
+2026,12,9,Who's That Puka-mon??,4870653,KC Concepcion,WR,WR,8.8,10.27,True,False,79.62,113.44,CLE,-1.0
+2026,12,10,Brock,-16016,Vikings D/ST,D/ST,D/ST,18.0,7.24,True,False,158.02,123.25,MIN,-1.0
+2026,12,10,Brock,-16002,Bills D/ST,D/ST,BE,4.0,5.57,False,True,158.02,123.25,BUF,-1.0
+2026,12,10,Brock,16737,Mike Evans,WR,BE,4.9,10.82,False,True,158.02,123.25,SF,-1.0
+2026,12,10,Brock,17372,Chris Boswell,K,K,6.5,4.98,True,False,158.02,123.25,PIT,-1.0
+2026,12,10,Brock,3040151,George Kittle,TE,TE,12.5,10.0,True,False,158.02,123.25,SF,-1.0
+2026,12,10,Brock,3046779,Jared Goff,QB,QB,14.82,16.76,True,False,158.02,123.25,DET,-1.0
+2026,12,10,Brock,3916148,Tony Pollard,RB,RB/WR/TE,11.7,12.73,True,False,158.02,123.25,TEN,-1.0
+2026,12,10,Brock,3916433,Jakobi Meyers,WR,BE,9.0,12.06,False,True,158.02,123.25,JAX,-1.0
+2026,12,10,Brock,4241474,Brian Robinson Jr.,RB,IR,0.0,0.0,False,False,158.02,123.25,ATL,-1.0
+2026,12,10,Brock,4361741,Brock Purdy,QB,BE,0.0,0.0,False,True,158.02,123.25,SF,-1.0
+2026,12,10,Brock,4373678,Khalil Shakir,WR,BE,4.8,7.17,False,True,158.02,123.25,BUF,-1.0
+2026,12,10,Brock,4426385,Zach Charbonnet,RB,BE,8.5,10.59,False,True,158.02,123.25,SEA,-1.0
+2026,12,10,Brock,4429615,Zay Flowers,WR,WR,19.5,11.53,True,False,158.02,123.25,BAL,-1.0
+2026,12,10,Brock,4430807,Bijan Robinson,RB,RB/WR/TE,25.3,15.97,True,False,158.02,123.25,ATL,-1.0
+2026,12,10,Brock,4596448,Bucky Irving,RB,RB,27.7,19.38,True,False,158.02,123.25,TB,-1.0
+2026,12,10,Brock,4685472,Tetairoa McMillan,WR,WR,9.7,11.02,True,False,158.02,123.25,CAR,-1.0
+2026,12,10,Brock,4890973,Ashton Jeanty,RB,RB,12.3,13.64,True,False,158.02,123.25,LV,-1.0
+2026,12,10,Brock,5083076,Harold Fannin Jr.,TE,BE,7.9,9.38,False,True,158.02,123.25,CLE,-1.0

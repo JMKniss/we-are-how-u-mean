@@ -1769,3 +1769,13 @@ season,week,team_id,team_name,score,opp_id,opp_name,opp_score,outcome,is_playoff
 2026,11,8,Team Rocket,137.02,4,Pickenschuuuuuuuuuu,119.36,W,False
 2026,11,9,Who's That Puka-mon??,58.86,6,GottaCatchaBall,101.5,L,False
 2026,11,10,Brock,148.3,5,This isnt my final Eveelotution,78.9,W,False
+2026,12,1,Rapidash to the Endzone,84.64,4,Pickenschuuuuuuuuuu,133.64,L,False
+2026,12,2,Machampionship Bound,137.72,8,Team Rocket,115.64,W,False
+2026,12,3,Nine tails is hot,109.46,6,GottaCatchaBall,152.64,L,False
+2026,12,4,Pickenschuuuuuuuuuu,133.64,1,Rapidash to the Endzone,84.64,W,False
+2026,12,5,This isnt my final Eveelotution,106.76,9,Who's That Puka-mon??,79.62,W,False
+2026,12,6,GottaCatchaBall,152.64,3,Nine tails is hot,109.46,W,False
+2026,12,7,J’Diglett Morgoones,204.94,10,Brock,158.02,W,False
+2026,12,8,Team Rocket,115.64,2,Machampionship Bound,137.72,L,False
+2026,12,9,Who's That Puka-mon??,79.62,5,This isnt my final Eveelotution,106.76,L,False
+2026,12,10,Brock,158.02,7,J’Diglett Morgoones,204.94,L,False

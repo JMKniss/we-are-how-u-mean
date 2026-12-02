@@ -35311,6 +35311,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,1,-16033,Ravens D/ST,D/ST,BAL,6.0,0.0
 2026,1,-16030,Jaguars D/ST,D/ST,JAX,13.0,0.0
 2026,1,-16029,Panthers D/ST,D/ST,CAR,-1.0,0.0
+2026,1,-16028,Commanders D/ST,D/ST,WSH,3.0,0.0
 2026,1,-16027,Buccaneers D/ST,D/ST,TB,9.0,0.0
 2026,1,-16026,Seahawks D/ST,D/ST,SEA,12.0,0.0
 2026,1,-16025,49ers D/ST,D/ST,SF,8.0,0.0
@@ -35364,6 +35365,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,1,3116164,Mike Gesicki,TE,CIN,16.3,5.0
 2026,1,3116165,Chris Godwin Jr.,WR,TB,6.3,4.0
 2026,1,3116365,Mark Andrews,TE,BAL,6.9,4.0
+2026,1,3116389,Samaje Perine,RB,CIN,6.5,3.0
 2026,1,3117251,Christian McCaffrey,RB,SF,11.3,5.0
 2026,1,3117256,Dalton Schultz,TE,HOU,5.5,4.0
 2026,1,3121023,Dallas Goedert,TE,PHI,21.7,4.0
@@ -35422,6 +35424,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,1,4360234,Evan McPherson,K,CIN,11.0,0.0
 2026,1,4360248,Kyle Pitts Sr.,TE,ATL,0.0,0.0
 2026,1,4360310,Trevor Lawrence,QB,JAX,26.1,0.0
+2026,1,4360438,Brandon Aiyuk,WR,None,0.0,0.0
 2026,1,4360569,Jordan Mason,RB,MIN,11.9,0.0
 2026,1,4360635,Chig Okonkwo,TE,WSH,2.6,2.0
 2026,1,4360689,Tyler Shough,QB,NO,22.2,0.0
@@ -35482,6 +35485,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,1,4430834,Jalen McMillan,WR,TB,0.0,0.0
 2026,1,4430878,Jaxon Smith-Njigba,WR,SEA,22.2,8.0
 2026,1,4430968,Kimani Vidal,RB,LAC,0.0,0.0
+2026,1,4431268,Chimere Dike,WR,TEN,-0.8,1.0
 2026,1,4431299,Rome Odunze,WR,CHI,6.2,2.0
 2026,1,4431431,Corey Kiner,RB,NE,1.1,0.0
 2026,1,4431452,Drake Maye,QB,NE,9.82,0.0
@@ -35519,6 +35523,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,1,4596448,Bucky Irving,RB,TB,16.8,7.0
 2026,1,4597500,Adonai Mitchell,WR,NYJ,7.5,3.0
 2026,1,4599739,Kendre Miller,RB,NO,9.0,0.0
+2026,1,4603186,Jack Bech,WR,LV,9.8,3.0
 2026,1,4608686,Kyle Monangai,RB,CHI,19.4,2.0
 2026,1,4612826,Ladd McConkey,WR,LAC,16.7,5.0
 2026,1,4635008,Keon Coleman,WR,BUF,0.6,1.0
@@ -35569,6 +35574,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,1,4870808,Jeremiyah Love,RB,ARI,12.0,2.0
 2026,1,4870847,Ja'Kobi Lane,WR,BAL,1.6,1.0
 2026,1,4871023,Carnell Tate,WR,TEN,5.8,4.0
+2026,1,4879194,Josh Cameron,WR,JAX,9.0,2.0
 2026,1,4880281,Jordyn Tyson,WR,NO,0.0,0.0
 2026,1,4882093,Bhayshul Tuten,RB,JAX,9.3,1.0
 2026,1,4883647,Elic Ayomanor,WR,TEN,7.6,1.0
@@ -35587,6 +35593,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,2,-16033,Ravens D/ST,D/ST,BAL,3.0,0.0
 2026,2,-16030,Jaguars D/ST,D/ST,JAX,2.0,0.0
 2026,2,-16029,Panthers D/ST,D/ST,CAR,21.0,0.0
+2026,2,-16028,Commanders D/ST,D/ST,WSH,-1.0,0.0
 2026,2,-16027,Buccaneers D/ST,D/ST,TB,2.0,0.0
 2026,2,-16026,Seahawks D/ST,D/ST,SEA,7.0,0.0
 2026,2,-16025,49ers D/ST,D/ST,SF,8.0,0.0
@@ -35640,6 +35647,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,2,3116164,Mike Gesicki,TE,CIN,0.0,0.0
 2026,2,3116165,Chris Godwin Jr.,WR,TB,7.3,3.0
 2026,2,3116365,Mark Andrews,TE,BAL,7.9,6.0
+2026,2,3116389,Samaje Perine,RB,CIN,2.7,1.0
 2026,2,3117251,Christian McCaffrey,RB,SF,20.6,4.0
 2026,2,3117256,Dalton Schultz,TE,HOU,20.0,12.0
 2026,2,3121023,Dallas Goedert,TE,PHI,0.9,1.0
@@ -35698,6 +35706,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,2,4360234,Evan McPherson,K,CIN,7.0,0.0
 2026,2,4360248,Kyle Pitts Sr.,TE,ATL,2.0,1.0
 2026,2,4360310,Trevor Lawrence,QB,JAX,6.16,0.0
+2026,2,4360438,Brandon Aiyuk,WR,None,0.0,0.0
 2026,2,4360569,Jordan Mason,RB,MIN,0.0,0.0
 2026,2,4360635,Chig Okonkwo,TE,WSH,0.0,0.0
 2026,2,4360689,Tyler Shough,QB,NO,21.38,0.0
@@ -35758,6 +35767,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,2,4430834,Jalen McMillan,WR,TB,0.0,0.0
 2026,2,4430878,Jaxon Smith-Njigba,WR,SEA,38.0,9.0
 2026,2,4430968,Kimani Vidal,RB,LAC,0.0,0.0
+2026,2,4431268,Chimere Dike,WR,TEN,0.0,0.0
 2026,2,4431299,Rome Odunze,WR,CHI,5.8,3.0
 2026,2,4431431,Corey Kiner,RB,NE,0.0,0.0
 2026,2,4431452,Drake Maye,QB,NE,8.02,0.0
@@ -35795,6 +35805,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,2,4596448,Bucky Irving,RB,TB,11.0,4.0
 2026,2,4597500,Adonai Mitchell,WR,NYJ,9.3,6.0
 2026,2,4599739,Kendre Miller,RB,NO,0.0,0.0
+2026,2,4603186,Jack Bech,WR,LV,2.5,2.0
 2026,2,4608686,Kyle Monangai,RB,CHI,6.8,2.0
 2026,2,4612826,Ladd McConkey,WR,LAC,5.0,3.0
 2026,2,4635008,Keon Coleman,WR,BUF,9.3,6.0
@@ -35846,6 +35857,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,2,4870808,Jeremiyah Love,RB,ARI,6.0,3.0
 2026,2,4870847,Ja'Kobi Lane,WR,BAL,0.0,0.0
 2026,2,4871023,Carnell Tate,WR,TEN,4.2,3.0
+2026,2,4879194,Josh Cameron,WR,JAX,0.0,0.0
 2026,2,4880281,Jordyn Tyson,WR,NO,0.0,0.0
 2026,2,4882093,Bhayshul Tuten,RB,JAX,13.2,2.0
 2026,2,4883647,Elic Ayomanor,WR,TEN,7.9,2.0
@@ -35864,6 +35876,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,3,-16033,Ravens D/ST,D/ST,BAL,5.0,0.0
 2026,3,-16030,Jaguars D/ST,D/ST,JAX,13.0,0.0
 2026,3,-16029,Panthers D/ST,D/ST,CAR,4.0,0.0
+2026,3,-16028,Commanders D/ST,D/ST,WSH,12.0,0.0
 2026,3,-16027,Buccaneers D/ST,D/ST,TB,5.0,0.0
 2026,3,-16026,Seahawks D/ST,D/ST,SEA,2.0,0.0
 2026,3,-16025,49ers D/ST,D/ST,SF,1.0,0.0
@@ -35917,6 +35930,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,3,3116164,Mike Gesicki,TE,CIN,11.2,3.0
 2026,3,3116165,Chris Godwin Jr.,WR,TB,4.0,3.0
 2026,3,3116365,Mark Andrews,TE,BAL,3.9,3.0
+2026,3,3116389,Samaje Perine,RB,CIN,1.9,1.0
 2026,3,3117251,Christian McCaffrey,RB,SF,19.6,4.0
 2026,3,3117256,Dalton Schultz,TE,HOU,4.5,3.0
 2026,3,3121023,Dallas Goedert,TE,PHI,0.0,0.0
@@ -35975,6 +35989,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,3,4360234,Evan McPherson,K,CIN,7.0,0.0
 2026,3,4360248,Kyle Pitts Sr.,TE,ATL,1.0,1.0
 2026,3,4360310,Trevor Lawrence,QB,JAX,19.78,0.0
+2026,3,4360438,Brandon Aiyuk,WR,None,0.0,0.0
 2026,3,4360569,Jordan Mason,RB,MIN,0.0,0.0
 2026,3,4360635,Chig Okonkwo,TE,WSH,0.0,0.0
 2026,3,4360689,Tyler Shough,QB,NO,23.8,0.0
@@ -36035,6 +36050,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,3,4430834,Jalen McMillan,WR,TB,0.0,0.0
 2026,3,4430878,Jaxon Smith-Njigba,WR,SEA,30.36,10.0
 2026,3,4430968,Kimani Vidal,RB,LAC,2.5,1.0
+2026,3,4431268,Chimere Dike,WR,TEN,-2.2,1.0
 2026,3,4431299,Rome Odunze,WR,CHI,5.9,3.0
 2026,3,4431431,Corey Kiner,RB,NE,3.2,1.0
 2026,3,4431452,Drake Maye,QB,NE,2.76,0.0
@@ -36071,6 +36087,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,3,4596448,Bucky Irving,RB,TB,6.8,2.0
 2026,3,4597500,Adonai Mitchell,WR,NYJ,0.0,0.0
 2026,3,4599739,Kendre Miller,RB,NO,1.9,2.0
+2026,3,4603186,Jack Bech,WR,LV,0.0,0.0
 2026,3,4608686,Kyle Monangai,RB,CHI,3.1,0.0
 2026,3,4612826,Ladd McConkey,WR,LAC,8.6,4.0
 2026,3,4635008,Keon Coleman,WR,BUF,4.2,1.0
@@ -36122,6 +36139,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,3,4870808,Jeremiyah Love,RB,ARI,19.4,5.0
 2026,3,4870847,Ja'Kobi Lane,WR,BAL,0.0,0.0
 2026,3,4871023,Carnell Tate,WR,TEN,8.8,6.0
+2026,3,4879194,Josh Cameron,WR,JAX,7.7,1.0
 2026,3,4880281,Jordyn Tyson,WR,NO,0.0,0.0
 2026,3,4882093,Bhayshul Tuten,RB,JAX,16.0,2.0
 2026,3,4883647,Elic Ayomanor,WR,TEN,1.6,1.0
@@ -36140,6 +36158,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,4,-16033,Ravens D/ST,D/ST,BAL,5.0,0.0
 2026,4,-16030,Jaguars D/ST,D/ST,JAX,8.0,0.0
 2026,4,-16029,Panthers D/ST,D/ST,CAR,1.0,0.0
+2026,4,-16028,Commanders D/ST,D/ST,WSH,5.0,0.0
 2026,4,-16027,Buccaneers D/ST,D/ST,TB,6.0,0.0
 2026,4,-16026,Seahawks D/ST,D/ST,SEA,11.0,0.0
 2026,4,-16025,49ers D/ST,D/ST,SF,5.0,0.0
@@ -36193,6 +36212,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,4,3116164,Mike Gesicki,TE,CIN,11.5,3.0
 2026,4,3116165,Chris Godwin Jr.,WR,TB,6.1,6.0
 2026,4,3116365,Mark Andrews,TE,BAL,11.2,5.0
+2026,4,3116389,Samaje Perine,RB,CIN,0.7,0.0
 2026,4,3117251,Christian McCaffrey,RB,SF,14.5,3.0
 2026,4,3117256,Dalton Schultz,TE,HOU,1.9,2.0
 2026,4,3121023,Dallas Goedert,TE,PHI,0.0,0.0
@@ -36251,6 +36271,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,4,4360234,Evan McPherson,K,CIN,3.5,0.0
 2026,4,4360248,Kyle Pitts Sr.,TE,ATL,6.2,3.0
 2026,4,4360310,Trevor Lawrence,QB,JAX,13.08,0.0
+2026,4,4360438,Brandon Aiyuk,WR,None,0.0,0.0
 2026,4,4360569,Jordan Mason,RB,MIN,0.0,0.0
 2026,4,4360635,Chig Okonkwo,TE,WSH,1.5,2.0
 2026,4,4360689,Tyler Shough,QB,NO,15.94,0.0
@@ -36311,6 +36332,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,4,4430834,Jalen McMillan,WR,TB,0.0,0.0
 2026,4,4430878,Jaxon Smith-Njigba,WR,SEA,10.1,5.0
 2026,4,4430968,Kimani Vidal,RB,LAC,10.6,2.0
+2026,4,4431268,Chimere Dike,WR,TEN,2.0,1.0
 2026,4,4431299,Rome Odunze,WR,CHI,12.4,6.0
 2026,4,4431431,Corey Kiner,RB,NE,0.0,0.0
 2026,4,4431452,Drake Maye,QB,NE,24.16,0.0
@@ -36347,6 +36369,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,4,4596448,Bucky Irving,RB,TB,6.1,0.0
 2026,4,4597500,Adonai Mitchell,WR,NYJ,0.0,0.0
 2026,4,4599739,Kendre Miller,RB,NO,0.9,2.0
+2026,4,4603186,Jack Bech,WR,LV,0.0,0.0
 2026,4,4608686,Kyle Monangai,RB,CHI,27.5,1.0
 2026,4,4612826,Ladd McConkey,WR,LAC,0.0,0.0
 2026,4,4635008,Keon Coleman,WR,BUF,20.6,6.0
@@ -36398,6 +36421,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,4,4870808,Jeremiyah Love,RB,ARI,6.0,1.0
 2026,4,4870847,Ja'Kobi Lane,WR,BAL,0.0,0.0
 2026,4,4871023,Carnell Tate,WR,TEN,16.0,9.0
+2026,4,4879194,Josh Cameron,WR,JAX,5.2,2.0
 2026,4,4880281,Jordyn Tyson,WR,NO,0.0,0.0
 2026,4,4882093,Bhayshul Tuten,RB,JAX,10.1,2.0
 2026,4,4883647,Elic Ayomanor,WR,TEN,2.7,1.0
@@ -36415,6 +36439,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,5,-16034,Texans D/ST,D/ST,HOU,12.0,0.0
 2026,5,-16033,Ravens D/ST,D/ST,BAL,7.0,0.0
 2026,5,-16030,Jaguars D/ST,D/ST,JAX,2.0,0.0
+2026,5,-16028,Commanders D/ST,D/ST,WSH,7.0,0.0
 2026,5,-16027,Buccaneers D/ST,D/ST,TB,7.0,0.0
 2026,5,-16026,Seahawks D/ST,D/ST,SEA,8.0,0.0
 2026,5,-16025,49ers D/ST,D/ST,SF,18.0,0.0
@@ -36465,6 +36490,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,5,3116164,Mike Gesicki,TE,CIN,6.9,1.0
 2026,5,3116165,Chris Godwin Jr.,WR,TB,5.5,3.0
 2026,5,3116365,Mark Andrews,TE,BAL,2.8,4.0
+2026,5,3116389,Samaje Perine,RB,CIN,14.8,2.0
 2026,5,3117251,Christian McCaffrey,RB,SF,15.8,3.0
 2026,5,3117256,Dalton Schultz,TE,HOU,4.5,3.0
 2026,5,3121023,Dallas Goedert,TE,PHI,6.8,6.0
@@ -36522,6 +36548,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,5,4360238,Dameon Pierce,RB,PHI,2.2,2.0
 2026,5,4360248,Kyle Pitts Sr.,TE,ATL,12.7,5.0
 2026,5,4360310,Trevor Lawrence,QB,JAX,19.74,0.0
+2026,5,4360438,Brandon Aiyuk,WR,None,0.0,0.0
 2026,5,4360569,Jordan Mason,RB,MIN,0.0,0.0
 2026,5,4360635,Chig Okonkwo,TE,WSH,8.0,4.0
 2026,5,4360689,Tyler Shough,QB,NO,-0.16,0.0
@@ -36580,6 +36607,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,5,4430834,Jalen McMillan,WR,TB,0.0,0.0
 2026,5,4430878,Jaxon Smith-Njigba,WR,SEA,20.3,5.0
 2026,5,4430968,Kimani Vidal,RB,LAC,12.1,1.0
+2026,5,4431268,Chimere Dike,WR,TEN,4.3,3.0
 2026,5,4431299,Rome Odunze,WR,CHI,3.5,3.0
 2026,5,4431431,Corey Kiner,RB,NE,4.4,1.0
 2026,5,4431452,Drake Maye,QB,NE,39.46,0.0
@@ -36615,6 +36643,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,5,4596448,Bucky Irving,RB,TB,30.5,2.0
 2026,5,4597500,Adonai Mitchell,WR,NYJ,0.0,0.0
 2026,5,4599739,Kendre Miller,RB,NO,9.0,0.0
+2026,5,4603186,Jack Bech,WR,LV,0.0,0.0
 2026,5,4608686,Kyle Monangai,RB,CHI,0.0,0.0
 2026,5,4612826,Ladd McConkey,WR,LAC,0.0,0.0
 2026,5,4635008,Keon Coleman,WR,BUF,7.2,1.0
@@ -36660,6 +36689,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,5,4870808,Jeremiyah Love,RB,ARI,2.2,0.0
 2026,5,4870847,Ja'Kobi Lane,WR,BAL,0.0,0.0
 2026,5,4871023,Carnell Tate,WR,TEN,1.1,1.0
+2026,5,4879194,Josh Cameron,WR,JAX,5.8,3.0
 2026,5,4880281,Jordyn Tyson,WR,NO,0.0,0.0
 2026,5,4882093,Bhayshul Tuten,RB,JAX,10.6,2.0
 2026,5,4883647,Elic Ayomanor,WR,TEN,2.2,1.0
@@ -36677,6 +36707,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,6,-16033,Ravens D/ST,D/ST,BAL,8.0,0.0
 2026,6,-16030,Jaguars D/ST,D/ST,JAX,1.0,0.0
 2026,6,-16029,Panthers D/ST,D/ST,CAR,4.0,0.0
+2026,6,-16028,Commanders D/ST,D/ST,WSH,4.0,0.0
 2026,6,-16027,Buccaneers D/ST,D/ST,TB,7.0,0.0
 2026,6,-16026,Seahawks D/ST,D/ST,SEA,3.0,0.0
 2026,6,-16025,49ers D/ST,D/ST,SF,5.0,0.0
@@ -36776,6 +36807,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,6,4360238,Dameon Pierce,RB,PHI,13.0,4.0
 2026,6,4360248,Kyle Pitts Sr.,TE,ATL,20.5,5.0
 2026,6,4360310,Trevor Lawrence,QB,JAX,27.34,0.0
+2026,6,4360438,Brandon Aiyuk,WR,None,0.0,0.0
 2026,6,4360635,Chig Okonkwo,TE,WSH,10.4,7.0
 2026,6,4360689,Tyler Shough,QB,NO,26.96,0.0
 2026,6,4360761,Michael Wilson,WR,ARI,5.2,4.0
@@ -36827,6 +36859,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,6,4430834,Jalen McMillan,WR,TB,0.0,0.0
 2026,6,4430878,Jaxon Smith-Njigba,WR,SEA,19.4,12.0
 2026,6,4430968,Kimani Vidal,RB,LAC,5.5,3.0
+2026,6,4431268,Chimere Dike,WR,TEN,0.0,0.0
 2026,6,4431299,Rome Odunze,WR,CHI,5.4,3.0
 2026,6,4431431,Corey Kiner,RB,NE,5.7,0.0
 2026,6,4431452,Drake Maye,QB,NE,23.8,0.0
@@ -36861,6 +36894,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,6,4596448,Bucky Irving,RB,TB,5.9,2.0
 2026,6,4597500,Adonai Mitchell,WR,NYJ,0.0,0.0
 2026,6,4599739,Kendre Miller,RB,NO,8.0,2.0
+2026,6,4603186,Jack Bech,WR,LV,0.0,0.0
 2026,6,4608686,Kyle Monangai,RB,CHI,0.0,0.0
 2026,6,4612826,Ladd McConkey,WR,LAC,2.2,1.0
 2026,6,4635008,Keon Coleman,WR,BUF,13.9,4.0
@@ -36907,6 +36941,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,6,4870808,Jeremiyah Love,RB,ARI,0.0,0.0
 2026,6,4870847,Ja'Kobi Lane,WR,BAL,6.0,4.0
 2026,6,4871023,Carnell Tate,WR,TEN,16.0,6.0
+2026,6,4879194,Josh Cameron,WR,JAX,0.0,0.0
 2026,6,4880281,Jordyn Tyson,WR,NO,0.0,0.0
 2026,6,4882093,Bhayshul Tuten,RB,JAX,22.7,4.0
 2026,6,4883647,Elic Ayomanor,WR,TEN,0.8,1.0
@@ -36972,6 +37007,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,7,3116164,Mike Gesicki,TE,CIN,7.1,1.0
 2026,7,3116165,Chris Godwin Jr.,WR,TB,4.7,4.0
 2026,7,3116365,Mark Andrews,TE,BAL,3.8,3.0
+2026,7,3116389,Samaje Perine,RB,CIN,7.6,0.0
 2026,7,3117251,Christian McCaffrey,RB,SF,19.0,6.0
 2026,7,3117256,Dalton Schultz,TE,HOU,7.0,5.0
 2026,7,3121023,Dallas Goedert,TE,PHI,7.3,5.0
@@ -37023,6 +37059,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,7,4360234,Evan McPherson,K,CIN,5.0,0.0
 2026,7,4360238,Dameon Pierce,RB,PHI,11.3,1.0
 2026,7,4360248,Kyle Pitts Sr.,TE,ATL,10.7,5.0
+2026,7,4360438,Brandon Aiyuk,WR,None,0.0,0.0
 2026,7,4360569,Jordan Mason,RB,MIN,6.8,0.0
 2026,7,4360689,Tyler Shough,QB,NO,12.82,0.0
 2026,7,4360761,Michael Wilson,WR,ARI,8.6,4.0
@@ -37073,6 +37110,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,7,4430807,Bijan Robinson,RB,ATL,13.7,5.0
 2026,7,4430834,Jalen McMillan,WR,TB,0.0,0.0
 2026,7,4430878,Jaxon Smith-Njigba,WR,SEA,26.8,9.0
+2026,7,4431268,Chimere Dike,WR,TEN,0.0,0.0
 2026,7,4431299,Rome Odunze,WR,CHI,8.9,4.0
 2026,7,4431431,Corey Kiner,RB,NE,1.3,0.0
 2026,7,4431452,Drake Maye,QB,NE,27.44,0.0
@@ -37104,6 +37142,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,7,4596448,Bucky Irving,RB,TB,22.5,1.0
 2026,7,4597500,Adonai Mitchell,WR,NYJ,0.0,0.0
 2026,7,4599739,Kendre Miller,RB,NO,4.3,3.0
+2026,7,4603186,Jack Bech,WR,LV,0.0,0.0
 2026,7,4608686,Kyle Monangai,RB,CHI,0.0,0.0
 2026,7,4678008,Jonathon Brooks,RB,CAR,0.0,0.0
 2026,7,4682648,Malachi Fields,WR,NYG,10.3,4.0
@@ -37164,6 +37203,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,8,-16033,Ravens D/ST,D/ST,BAL,2.0,0.0
 2026,8,-16030,Jaguars D/ST,D/ST,JAX,18.0,0.0
 2026,8,-16029,Panthers D/ST,D/ST,CAR,6.0,0.0
+2026,8,-16028,Commanders D/ST,D/ST,WSH,12.0,0.0
 2026,8,-16027,Buccaneers D/ST,D/ST,TB,13.0,0.0
 2026,8,-16026,Seahawks D/ST,D/ST,SEA,2.0,0.0
 2026,8,-16024,Chargers D/ST,D/ST,LAC,3.0,0.0
@@ -37209,6 +37249,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,8,3116164,Mike Gesicki,TE,CIN,15.6,4.0
 2026,8,3116165,Chris Godwin Jr.,WR,TB,0.0,0.0
 2026,8,3116365,Mark Andrews,TE,BAL,2.9,3.0
+2026,8,3116389,Samaje Perine,RB,CIN,2.4,1.0
 2026,8,3121023,Dallas Goedert,TE,PHI,5.2,4.0
 2026,8,3121422,Terry McLaurin,WR,WSH,0.0,0.0
 2026,8,3128429,Courtland Sutton,WR,DEN,7.3,4.0
@@ -37310,6 +37351,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,8,4430834,Jalen McMillan,WR,TB,0.0,0.0
 2026,8,4430878,Jaxon Smith-Njigba,WR,SEA,20.8,6.0
 2026,8,4430968,Kimani Vidal,RB,LAC,4.0,2.0
+2026,8,4431268,Chimere Dike,WR,TEN,15.6,5.0
 2026,8,4431299,Rome Odunze,WR,CHI,10.7,4.0
 2026,8,4431431,Corey Kiner,RB,NE,3.8,0.0
 2026,8,4431452,Drake Maye,QB,NE,21.46,0.0
@@ -37339,6 +37381,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,8,4596334,Keaton Mitchell,RB,LAC,3.8,3.0
 2026,8,4596448,Bucky Irving,RB,TB,21.0,0.0
 2026,8,4597500,Adonai Mitchell,WR,NYJ,23.7,7.0
+2026,8,4603186,Jack Bech,WR,LV,0.0,0.0
 2026,8,4608686,Kyle Monangai,RB,CHI,0.0,0.0
 2026,8,4612826,Ladd McConkey,WR,LAC,10.6,4.0
 2026,8,4635008,Keon Coleman,WR,BUF,0.9,1.0
@@ -37384,6 +37427,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,8,4870808,Jeremiyah Love,RB,ARI,2.3,0.0
 2026,8,4870847,Ja'Kobi Lane,WR,BAL,1.8,1.0
 2026,8,4871023,Carnell Tate,WR,TEN,0.0,0.0
+2026,8,4879194,Josh Cameron,WR,JAX,0.0,0.0
 2026,8,4882093,Bhayshul Tuten,RB,JAX,28.9,2.0
 2026,8,4883647,Elic Ayomanor,WR,TEN,4.9,3.0
 2026,8,4887558,Emanuel Wilson,RB,SEA,0.0,0.0
@@ -37400,6 +37444,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,9,-16033,Ravens D/ST,D/ST,BAL,1.0,0.0
 2026,9,-16030,Jaguars D/ST,D/ST,JAX,10.0,0.0
 2026,9,-16029,Panthers D/ST,D/ST,CAR,3.0,0.0
+2026,9,-16028,Commanders D/ST,D/ST,WSH,5.0,0.0
 2026,9,-16027,Buccaneers D/ST,D/ST,TB,11.0,0.0
 2026,9,-16026,Seahawks D/ST,D/ST,SEA,9.0,0.0
 2026,9,-16025,49ers D/ST,D/ST,SF,17.0,0.0
@@ -37448,6 +37493,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,9,3116164,Mike Gesicki,TE,CIN,2.1,2.0
 2026,9,3116165,Chris Godwin Jr.,WR,TB,3.8,2.0
 2026,9,3116365,Mark Andrews,TE,BAL,1.9,2.0
+2026,9,3116389,Samaje Perine,RB,CIN,4.3,0.0
 2026,9,3117251,Christian McCaffrey,RB,SF,21.7,2.0
 2026,9,3117256,Dalton Schultz,TE,HOU,5.2,2.0
 2026,9,3121023,Dallas Goedert,TE,PHI,7.5,5.0
@@ -37503,6 +37549,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,9,4360238,Dameon Pierce,RB,PHI,0.0,0.0
 2026,9,4360248,Kyle Pitts Sr.,TE,ATL,3.8,3.0
 2026,9,4360310,Trevor Lawrence,QB,JAX,13.58,0.0
+2026,9,4360438,Brandon Aiyuk,WR,None,0.0,0.0
 2026,9,4360569,Jordan Mason,RB,MIN,5.2,2.0
 2026,9,4360635,Chig Okonkwo,TE,WSH,7.7,6.0
 2026,9,4360689,Tyler Shough,QB,NO,17.7,0.0
@@ -37593,6 +37640,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,9,4596334,Keaton Mitchell,RB,LAC,6.2,3.0
 2026,9,4596448,Bucky Irving,RB,TB,25.5,4.0
 2026,9,4597500,Adonai Mitchell,WR,NYJ,0.0,0.0
+2026,9,4603186,Jack Bech,WR,LV,1.4,1.0
 2026,9,4608686,Kyle Monangai,RB,CHI,0.0,0.0
 2026,9,4612826,Ladd McConkey,WR,LAC,0.0,0.0
 2026,9,4635008,Keon Coleman,WR,BUF,3.2,3.0
@@ -37641,6 +37689,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,9,4870795,Makai Lemon,WR,PHI,9.1,6.0
 2026,9,4870808,Jeremiyah Love,RB,ARI,0.0,0.0
 2026,9,4870847,Ja'Kobi Lane,WR,BAL,0.0,0.0
+2026,9,4879194,Josh Cameron,WR,JAX,1.1,1.0
 2026,9,4880281,Jordyn Tyson,WR,NO,3.0,4.0
 2026,9,4882093,Bhayshul Tuten,RB,JAX,8.9,0.0
 2026,9,4887558,Emanuel Wilson,RB,SEA,0.0,0.0
@@ -37658,6 +37707,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,10,-16033,Ravens D/ST,D/ST,BAL,4.0,0.0
 2026,10,-16030,Jaguars D/ST,D/ST,JAX,3.0,0.0
 2026,10,-16029,Panthers D/ST,D/ST,CAR,7.0,0.0
+2026,10,-16028,Commanders D/ST,D/ST,WSH,7.0,0.0
 2026,10,-16026,Seahawks D/ST,D/ST,SEA,9.0,0.0
 2026,10,-16025,49ers D/ST,D/ST,SF,4.0,0.0
 2026,10,-16024,Chargers D/ST,D/ST,LAC,6.0,0.0
@@ -37703,6 +37753,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,10,3055899,Harrison Butker,K,KC,5.0,0.0
 2026,10,3116164,Mike Gesicki,TE,CIN,1.4,1.0
 2026,10,3116365,Mark Andrews,TE,BAL,12.2,8.0
+2026,10,3116389,Samaje Perine,RB,CIN,11.9,4.0
 2026,10,3117251,Christian McCaffrey,RB,SF,44.3,4.0
 2026,10,3117256,Dalton Schultz,TE,HOU,7.6,1.0
 2026,10,3121422,Terry McLaurin,WR,WSH,0.0,0.0
@@ -37752,6 +37803,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,10,4360234,Evan McPherson,K,CIN,5.5,0.0
 2026,10,4360248,Kyle Pitts Sr.,TE,ATL,5.0,4.0
 2026,10,4360310,Trevor Lawrence,QB,JAX,26.78,0.0
+2026,10,4360438,Brandon Aiyuk,WR,None,0.0,0.0
 2026,10,4360569,Jordan Mason,RB,MIN,5.9,0.0
 2026,10,4360635,Chig Okonkwo,TE,WSH,4.4,4.0
 2026,10,4360689,Tyler Shough,QB,NO,9.98,0.0
@@ -37805,6 +37857,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,10,4430807,Bijan Robinson,RB,ATL,15.7,4.0
 2026,10,4430878,Jaxon Smith-Njigba,WR,SEA,27.1,8.0
 2026,10,4430968,Kimani Vidal,RB,LAC,2.4,2.0
+2026,10,4431268,Chimere Dike,WR,TEN,3.1,2.0
 2026,10,4431431,Corey Kiner,RB,NE,2.5,0.0
 2026,10,4431452,Drake Maye,QB,NE,3.02,0.0
 2026,10,4431459,Tyler Warren,TE,IND,1.4,2.0
@@ -37834,6 +37887,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,10,4595348,Malik Nabers,WR,NYG,4.9,5.0
 2026,10,4596334,Keaton Mitchell,RB,LAC,-0.6,0.0
 2026,10,4597500,Adonai Mitchell,WR,NYJ,7.4,3.0
+2026,10,4603186,Jack Bech,WR,LV,2.0,2.0
 2026,10,4612826,Ladd McConkey,WR,LAC,0.0,0.0
 2026,10,4635008,Keon Coleman,WR,BUF,1.6,1.0
 2026,10,4678008,Jonathon Brooks,RB,CAR,0.0,0.0
@@ -37879,6 +37933,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,10,4870808,Jeremiyah Love,RB,ARI,0.0,0.0
 2026,10,4870847,Ja'Kobi Lane,WR,BAL,7.6,3.0
 2026,10,4871023,Carnell Tate,WR,TEN,0.0,0.0
+2026,10,4879194,Josh Cameron,WR,JAX,13.2,3.0
 2026,10,4880281,Jordyn Tyson,WR,NO,13.5,11.0
 2026,10,4882093,Bhayshul Tuten,RB,JAX,18.8,3.0
 2026,10,4883647,Elic Ayomanor,WR,TEN,10.4,5.0
@@ -37897,6 +37952,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,11,-16033,Ravens D/ST,D/ST,BAL,11.0,0.0
 2026,11,-16030,Jaguars D/ST,D/ST,JAX,3.0,0.0
 2026,11,-16029,Panthers D/ST,D/ST,CAR,7.0,0.0
+2026,11,-16028,Commanders D/ST,D/ST,WSH,3.0,0.0
 2026,11,-16027,Buccaneers D/ST,D/ST,TB,0.0,0.0
 2026,11,-16025,49ers D/ST,D/ST,SF,14.0,0.0
 2026,11,-16024,Chargers D/ST,D/ST,LAC,1.0,0.0
@@ -37938,6 +37994,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,11,3116164,Mike Gesicki,TE,CIN,10.2,5.0
 2026,11,3116165,Chris Godwin Jr.,WR,TB,2.8,3.0
 2026,11,3116365,Mark Andrews,TE,BAL,2.4,2.0
+2026,11,3116389,Samaje Perine,RB,CIN,10.7,4.0
 2026,11,3117251,Christian McCaffrey,RB,SF,13.2,2.0
 2026,11,3117256,Dalton Schultz,TE,HOU,1.6,1.0
 2026,11,3121023,Dallas Goedert,TE,PHI,4.3,1.0
@@ -37987,6 +38044,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,11,4360234,Evan McPherson,K,CIN,6.0,0.0
 2026,11,4360238,Dameon Pierce,RB,PHI,0.0,0.0
 2026,11,4360310,Trevor Lawrence,QB,JAX,10.74,0.0
+2026,11,4360438,Brandon Aiyuk,WR,None,0.0,0.0
 2026,11,4360569,Jordan Mason,RB,MIN,4.2,1.0
 2026,11,4360635,Chig Okonkwo,TE,WSH,8.6,4.0
 2026,11,4360689,Tyler Shough,QB,NO,14.28,0.0
@@ -38034,6 +38092,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,11,4430539,Brenton Strange,TE,JAX,3.1,3.0
 2026,11,4430834,Jalen McMillan,WR,TB,0.0,0.0
 2026,11,4430968,Kimani Vidal,RB,LAC,6.4,2.0
+2026,11,4431268,Chimere Dike,WR,TEN,9.3,6.0
 2026,11,4431299,Rome Odunze,WR,CHI,6.5,4.0
 2026,11,4431459,Tyler Warren,TE,IND,2.7,1.0
 2026,11,4431492,Roman Wilson,WR,PIT,5.8,3.0
@@ -38063,6 +38122,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,11,4596334,Keaton Mitchell,RB,LAC,1.1,1.0
 2026,11,4596448,Bucky Irving,RB,TB,17.5,3.0
 2026,11,4597500,Adonai Mitchell,WR,NYJ,4.0,2.0
+2026,11,4603186,Jack Bech,WR,LV,18.8,8.0
 2026,11,4608686,Kyle Monangai,RB,CHI,1.8,0.0
 2026,11,4612826,Ladd McConkey,WR,LAC,17.2,5.0
 2026,11,4635008,Keon Coleman,WR,BUF,2.7,2.0
@@ -38105,6 +38165,7 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,11,4870808,Jeremiyah Love,RB,ARI,0.0,0.0
 2026,11,4870847,Ja'Kobi Lane,WR,BAL,0.0,0.0
 2026,11,4871023,Carnell Tate,WR,TEN,12.8,2.0
+2026,11,4879194,Josh Cameron,WR,JAX,5.9,3.0
 2026,11,4880281,Jordyn Tyson,WR,NO,1.5,1.0
 2026,11,4882093,Bhayshul Tuten,RB,JAX,6.8,3.0
 2026,11,4883647,Elic Ayomanor,WR,TEN,4.2,3.0
@@ -38116,3 +38177,282 @@ season,week,player_id,player_name,position,pro_team,points,receptions
 2026,11,5083315,Kenyon Sadiq,TE,NYJ,4.5,3.0
 2026,11,5083754,Ryan Flournoy,WR,DAL,1.6,1.0
 2026,11,5123663,Isaac TeSlaa,WR,DET,0.0,0.0
+2026,12,-16034,Texans D/ST,D/ST,HOU,3.0,0.0
+2026,12,-16033,Ravens D/ST,D/ST,BAL,9.0,0.0
+2026,12,-16030,Jaguars D/ST,D/ST,JAX,3.0,0.0
+2026,12,-16029,Panthers D/ST,D/ST,CAR,12.0,0.0
+2026,12,-16028,Commanders D/ST,D/ST,WSH,19.0,0.0
+2026,12,-16027,Buccaneers D/ST,D/ST,TB,1.0,0.0
+2026,12,-16026,Seahawks D/ST,D/ST,SEA,3.0,0.0
+2026,12,-16025,49ers D/ST,D/ST,SF,14.0,0.0
+2026,12,-16024,Chargers D/ST,D/ST,LAC,2.0,0.0
+2026,12,-16023,Steelers D/ST,D/ST,PIT,23.0,0.0
+2026,12,-16021,Eagles D/ST,D/ST,PHI,10.0,0.0
+2026,12,-16020,Jets D/ST,D/ST,NYJ,12.0,0.0
+2026,12,-16019,Giants D/ST,D/ST,NYG,7.0,0.0
+2026,12,-16018,Saints D/ST,D/ST,NO,2.0,0.0
+2026,12,-16017,Patriots D/ST,D/ST,NE,11.0,0.0
+2026,12,-16016,Vikings D/ST,D/ST,MIN,18.0,0.0
+2026,12,-16014,Rams D/ST,D/ST,LAR,10.0,0.0
+2026,12,-16013,Raiders D/ST,D/ST,LV,9.0,0.0
+2026,12,-16012,Chiefs D/ST,D/ST,KC,9.0,0.0
+2026,12,-16010,Titans D/ST,D/ST,TEN,-2.0,0.0
+2026,12,-16009,Packers D/ST,D/ST,GB,3.0,0.0
+2026,12,-16008,Lions D/ST,D/ST,DET,7.0,0.0
+2026,12,-16007,Broncos D/ST,D/ST,DEN,7.0,0.0
+2026,12,-16006,Cowboys D/ST,D/ST,DAL,5.0,0.0
+2026,12,-16005,Browns D/ST,D/ST,CLE,7.0,0.0
+2026,12,-16004,Bengals D/ST,D/ST,CIN,7.0,0.0
+2026,12,-16003,Bears D/ST,D/ST,CHI,2.0,0.0
+2026,12,-16002,Bills D/ST,D/ST,BUF,4.0,0.0
+2026,12,-16001,Falcons D/ST,D/ST,ATL,2.0,0.0
+2026,12,12483,Matthew Stafford,QB,LAR,2.6,0.0
+2026,12,14880,Kirk Cousins,QB,MIN,9.24,0.0
+2026,12,15818,Keenan Allen,WR,SF,2.3,2.0
+2026,12,15847,Travis Kelce,TE,KC,9.1,4.0
+2026,12,16737,Mike Evans,WR,SF,4.9,2.0
+2026,12,16800,Davante Adams,WR,LAR,0.0,0.0
+2026,12,17372,Chris Boswell,K,PIT,6.5,0.0
+2026,12,17427,Cairo Santos,K,CHI,6.0,0.0
+2026,12,2473037,Jason Myers,K,SEA,4.0,0.0
+2026,12,2573401,Tyler Higbee,TE,LAR,1.9,1.0
+2026,12,2577417,Dak Prescott,QB,DAL,25.54,0.0
+2026,12,2578570,Jacoby Brissett,QB,BAL,14.44,0.0
+2026,12,2969939,Jameis Winston,QB,NYG,6.2,0.0
+2026,12,2971573,Ka'imi Fairbairn,K,HOU,9.0,0.0
+2026,12,2973405,Kalif Raymond,WR,CHI,3.5,3.0
+2026,12,2976212,Stefon Diggs,WR,WSH,10.1,7.0
+2026,12,2985659,Wil Lutz,K,DEN,1.0,0.0
+2026,12,2991662,Mack Hollins,WR,NE,10.7,3.0
+2026,12,3040151,George Kittle,TE,SF,12.5,2.0
+2026,12,3042519,Aaron Jones Sr.,RB,MIN,12.5,3.0
+2026,12,3043078,Derrick Henry,RB,BAL,9.1,1.0
+2026,12,3046439,Hunter Henry,TE,NE,6.3,5.0
+2026,12,3046779,Jared Goff,QB,DET,14.82,0.0
+2026,12,3054850,Alvin Kamara,RB,NO,1.8,1.0
+2026,12,3055899,Harrison Butker,K,KC,1.5,0.0
+2026,12,3116164,Mike Gesicki,TE,CIN,1.6,1.0
+2026,12,3116165,Chris Godwin Jr.,WR,TB,6.4,5.0
+2026,12,3116365,Mark Andrews,TE,BAL,3.0,2.0
+2026,12,3116389,Samaje Perine,RB,CIN,6.4,0.0
+2026,12,3117251,Christian McCaffrey,RB,SF,16.6,5.0
+2026,12,3117256,Dalton Schultz,TE,HOU,10.1,3.0
+2026,12,3121023,Dallas Goedert,TE,PHI,1.4,1.0
+2026,12,3121422,Terry McLaurin,WR,WSH,0.0,0.0
+2026,12,3126486,Deebo Samuel Sr.,WR,SF,13.9,6.0
+2026,12,3128429,Courtland Sutton,WR,DEN,0.9,1.0
+2026,12,3139477,Patrick Mahomes,QB,KC,5.16,0.0
+2026,12,3149687,Chris Brooks,RB,GB,4.6,4.0
+2026,12,3150744,Chase McLaughlin,K,TB,0.0,0.0
+2026,12,3886598,Jauan Jennings,WR,MIN,1.5,1.0
+2026,12,3895856,Christian Kirk,WR,SF,0.0,0.0
+2026,12,3912547,Sam Darnold,QB,SEA,15.04,0.0
+2026,12,3915411,Ty Johnson,RB,BUF,2.2,2.0
+2026,12,3915416,DJ Moore,WR,BUF,2.5,2.0
+2026,12,3915511,Joe Burrow,QB,CIN,19.14,0.0
+2026,12,3916148,Tony Pollard,RB,TEN,11.7,5.0
+2026,12,3916387,Lamar Jackson,QB,BAL,0.0,0.0
+2026,12,3916433,Jakobi Meyers,WR,JAX,9.0,6.0
+2026,12,3917232,Tyler Bass,K,BUF,6.0,0.0
+2026,12,3917315,Kyler Murray,QB,MIN,0.0,0.0
+2026,12,3918298,Josh Allen,QB,BUF,3.54,0.0
+2026,12,3929630,Saquon Barkley,RB,PHI,0.7,0.0
+2026,12,3929645,Juwan Johnson,TE,NO,0.0,0.0
+2026,12,3953687,Brandon Aubrey,K,DAL,6.5,0.0
+2026,12,4032473,Rashid Shaheed,WR,SEA,-1.0,0.0
+2026,12,4034949,Eddy Pineiro,K,SF,4.0,0.0
+2026,12,4035538,David Montgomery,RB,HOU,5.9,2.0
+2026,12,4035687,Michael Pittman Jr.,WR,PIT,1.2,1.0
+2026,12,4036133,T.J. Hockenson,TE,MIN,15.8,5.0
+2026,12,4036378,Jordan Love,QB,GB,8.62,0.0
+2026,12,4038441,Justice Hill,RB,BAL,13.5,2.0
+2026,12,4038815,Rico Dowdle,RB,PIT,5.9,1.0
+2026,12,4038941,Justin Herbert,QB,LAC,0.0,0.0
+2026,12,4040715,Jalen Hurts,QB,PHI,0.0,0.0
+2026,12,4040761,Devin Singletary,RB,NYG,2.9,0.0
+2026,12,4047365,Josh Jacobs,RB,GB,0.0,0.0
+2026,12,4047646,A.J. Brown,WR,NE,0.0,0.0
+2026,12,4047650,DK Metcalf,WR,PIT,11.1,3.0
+2026,12,4239993,Tee Higgins,WR,CIN,0.0,0.0
+2026,12,4239996,Travis Etienne Jr.,RB,NO,9.4,5.0
+2026,12,4241389,CeeDee Lamb,WR,DAL,16.9,7.0
+2026,12,4241416,Chuba Hubbard,RB,CAR,42.0,4.0
+2026,12,4241474,Brian Robinson Jr.,RB,ATL,0.0,0.0
+2026,12,4241478,DeVonta Smith,WR,PHI,37.5,11.0
+2026,12,4241555,Elijah Mitchell,RB,None,0.0,0.0
+2026,12,4241985,J.K. Dobbins,RB,DEN,0.0,0.0
+2026,12,4242335,Jonathan Taylor,RB,IND,31.4,3.0
+2026,12,4242355,Jake Ferguson,TE,DAL,0.0,0.0
+2026,12,4242557,Colby Parkinson,TE,LAR,0.9,2.0
+2026,12,4248528,Christian Watson,WR,GB,14.5,4.0
+2026,12,4249087,Matt Gay,K,LV,7.0,0.0
+2026,12,4258173,Nico Collins,WR,HOU,13.2,6.0
+2026,12,4259545,D'Andre Swift,RB,CHI,25.7,7.0
+2026,12,4262921,Justin Jefferson,WR,MIN,11.4,8.0
+2026,12,4360078,Alec Pierce,WR,IND,0.0,0.0
+2026,12,4360234,Evan McPherson,K,CIN,4.0,0.0
+2026,12,4360238,Dameon Pierce,RB,PHI,0.0,0.0
+2026,12,4360248,Kyle Pitts Sr.,TE,ATL,3.4,3.0
+2026,12,4360310,Trevor Lawrence,QB,JAX,16.42,0.0
+2026,12,4360569,Jordan Mason,RB,MIN,13.0,1.0
+2026,12,4360635,Chig Okonkwo,TE,WSH,4.8,4.0
+2026,12,4360689,Tyler Shough,QB,NO,13.22,0.0
+2026,12,4360761,Michael Wilson,WR,ARI,0.0,0.0
+2026,12,4360797,Tutu Atwell,WR,LAR,0.0,0.0
+2026,12,4360939,Rashod Bateman,WR,BAL,0.0,0.0
+2026,12,4361050,Isaiah Likely,TE,NYG,3.5,1.0
+2026,12,4361307,Trey McBride,TE,ARI,15.7,6.0
+2026,12,4361370,Chris Olave,WR,NO,16.4,7.0
+2026,12,4361411,Pat Freiermuth,TE,PIT,0.6,1.0
+2026,12,4361432,Romeo Doubs,WR,NE,0.0,0.0
+2026,12,4361579,Javonte Williams,RB,DAL,31.8,3.0
+2026,12,4361741,Brock Purdy,QB,SF,0.0,0.0
+2026,12,4362081,Cameron Dicker,K,LAC,2.5,0.0
+2026,12,4362238,Chase Brown,RB,CIN,3.5,1.0
+2026,12,4362249,Jayden Reed,WR,GB,0.0,0.0
+2026,12,4362478,Emari Demercado,RB,HOU,0.0,0.0
+2026,12,4362619,Chris Rodriguez Jr.,RB,JAX,21.8,0.0
+2026,12,4362628,Ja'Marr Chase,WR,CIN,2.0,1.0
+2026,12,4366031,Tank Dell,WR,HOU,8.4,4.0
+2026,12,4371733,Kenny Gainwell,RB,TB,4.3,4.0
+2026,12,4372016,Jaylen Waddle,WR,DEN,7.8,5.0
+2026,12,4373626,Tyler Allgeier,RB,ARI,16.1,1.0
+2026,12,4373678,Khalil Shakir,WR,BUF,4.8,3.0
+2026,12,4374302,Amon-Ra St. Brown,WR,DET,18.1,7.0
+2026,12,4379399,James Cook III,RB,BUF,19.0,1.0
+2026,12,4385690,Dalton Kincaid,TE,BUF,2.3,2.0
+2026,12,4426338,Bo Nix,QB,DEN,1.46,0.0
+2026,12,4426348,Jayden Daniels,QB,WSH,7.1,0.0
+2026,12,4426354,George Pickens,WR,DAL,9.2,5.0
+2026,12,4426385,Zach Charbonnet,RB,SEA,8.5,3.0
+2026,12,4426386,Roschon Johnson,RB,CHI,0.0,0.0
+2026,12,4426388,Jameson Williams,WR,DET,11.0,6.0
+2026,12,4426502,Drake London,WR,ATL,13.8,6.0
+2026,12,4426515,Puka Nacua,WR,LAR,0.0,0.0
+2026,12,4427095,DeMario Douglas,WR,NE,3.0,2.0
+2026,12,4427366,Breece Hall,RB,NYJ,2.3,0.0
+2026,12,4428331,Rashee Rice,WR,KC,2.9,2.0
+2026,12,4428557,Tyjae Spears,RB,TEN,0.0,0.0
+2026,12,4428718,Tre Tucker,WR,LV,2.9,1.0
+2026,12,4428850,Dontayvion Wicks,WR,PHI,0.0,0.0
+2026,12,4429013,Tank Bigsby,RB,PHI,0.0,0.0
+2026,12,4429022,Kayshon Boutte,WR,HOU,0.0,0.0
+2026,12,4429023,MarShawn Lloyd,RB,GB,2.1,1.0
+2026,12,4429025,Quentin Johnston,WR,LAC,2.7,1.0
+2026,12,4429059,Woody Marks,RB,HOU,6.8,4.0
+2026,12,4429086,Michael Mayer,TE,LV,15.8,5.0
+2026,12,4429096,Blake Corum,RB,LAR,27.5,2.0
+2026,12,4429160,De'Von Achane,RB,MIA,0.0,0.0
+2026,12,4429205,Jordan Addison,WR,MIN,0.0,0.0
+2026,12,4429615,Zay Flowers,WR,BAL,19.5,5.0
+2026,12,4429795,Jahmyr Gibbs,RB,DET,45.7,5.0
+2026,12,4429835,George Holani,RB,SEA,0.0,0.0
+2026,12,4430027,Sam LaPorta,TE,DET,12.4,4.0
+2026,12,4430539,Brenton Strange,TE,JAX,8.3,5.0
+2026,12,4430737,Kyren Williams,RB,LAR,14.5,4.0
+2026,12,4430807,Bijan Robinson,RB,ATL,25.3,2.0
+2026,12,4430834,Jalen McMillan,WR,TB,0.0,0.0
+2026,12,4430878,Jaxon Smith-Njigba,WR,SEA,23.3,7.0
+2026,12,4430968,Kimani Vidal,RB,LAC,5.4,3.0
+2026,12,4431268,Chimere Dike,WR,TEN,5.9,6.0
+2026,12,4431299,Rome Odunze,WR,CHI,23.7,6.0
+2026,12,4431431,Corey Kiner,RB,NE,2.8,0.0
+2026,12,4431452,Drake Maye,QB,NE,0.0,0.0
+2026,12,4431459,Tyler Warren,TE,IND,9.3,6.0
+2026,12,4431492,Roman Wilson,WR,PIT,4.2,1.0
+2026,12,4431545,Will Shipley,RB,PHI,4.6,0.0
+2026,12,4431611,Caleb Williams,QB,CHI,24.3,0.0
+2026,12,4432577,C.J. Stroud,QB,HOU,23.54,0.0
+2026,12,4432620,Parker Washington,WR,JAX,0.0,0.0
+2026,12,4432665,Brock Bowers,TE,LV,0.0,0.0
+2026,12,4432708,Marvin Harrison Jr.,WR,HOU,14.3,4.0
+2026,12,4432710,TreVeyon Henderson,RB,NE,0.0,0.0
+2026,12,4432773,Brian Thomas Jr.,WR,JAX,1.2,1.0
+2026,12,4433970,J.J. McCarthy,QB,NYG,12.62,0.0
+2026,12,4567048,Kenneth Walker III,RB,KC,0.0,0.0
+2026,12,4567104,Will Reichard,K,MIN,4.0,0.0
+2026,12,4567156,Treylon Burks,WR,WSH,2.3,1.0
+2026,12,4567750,Emeka Egbuka,WR,TB,16.9,7.0
+2026,12,4568490,RJ Harvey,RB,DEN,0.0,0.0
+2026,12,4569173,Rhamondre Stevenson,RB,NE,39.0,4.0
+2026,12,4569559,Devaughn Vele,WR,NO,10.2,3.0
+2026,12,4569587,Wan'Dale Robinson,WR,TEN,0.0,0.0
+2026,12,4569603,Malik Washington,WR,MIA,2.3,2.0
+2026,12,4569618,Garrett Wilson,WR,NYJ,9.4,4.0
+2026,12,4569682,Audric Estime,RB,NO,2.1,0.0
+2026,12,4569987,Jaylen Warren,RB,PIT,5.1,1.0
+2026,12,4570037,Terrance Ferguson,TE,LAR,0.0,0.0
+2026,12,4571557,Spencer Shrader,K,IND,8.5,0.0
+2026,12,4572680,Tucker Kraft,TE,GB,1.9,3.0
+2026,12,4575131,Jacory Croskey-Merritt,RB,WSH,14.7,2.0
+2026,12,4586312,Jaylin Noel,WR,HOU,0.0,0.0
+2026,12,4595348,Malik Nabers,WR,NYG,8.7,4.0
+2026,12,4596334,Keaton Mitchell,RB,LAC,0.0,0.0
+2026,12,4596448,Bucky Irving,RB,TB,27.7,2.0
+2026,12,4597500,Adonai Mitchell,WR,NYJ,14.0,3.0
+2026,12,4603186,Jack Bech,WR,LV,0.8,1.0
+2026,12,4608686,Kyle Monangai,RB,CHI,15.4,1.0
+2026,12,4612826,Ladd McConkey,WR,LAC,4.8,2.0
+2026,12,4635008,Keon Coleman,WR,BUF,0.0,0.0
+2026,12,4678008,Jonathon Brooks,RB,CAR,0.0,0.0
+2026,12,4682648,Malachi Fields,WR,NYG,22.0,4.0
+2026,12,4682745,Jaylen Wright,RB,MIA,0.6,1.0
+2026,12,4683062,Xavier Worthy,WR,KC,0.0,0.0
+2026,12,4685247,Braelon Allen,RB,NYJ,7.9,1.0
+2026,12,4685261,Germie Bernard,WR,PIT,6.3,1.0
+2026,12,4685278,Luther Burden III,WR,CHI,6.0,3.0
+2026,12,4685382,Omarion Hampton,RB,LAC,18.9,2.0
+2026,12,4685472,Tetairoa McMillan,WR,CAR,9.7,6.0
+2026,12,4685512,Jadarian Price,RB,SEA,3.9,1.0
+2026,12,4685702,Quinshon Judkins,RB,CLE,7.6,2.0
+2026,12,4685720,Bryce Young,QB,CAR,20.16,0.0
+2026,12,4686361,Cam Little,K,JAX,9.5,0.0
+2026,12,4686422,Xavier Hutchinson,WR,HOU,1.6,1.0
+2026,12,4686468,Seth McGowan,RB,IND,0.0,0.0
+2026,12,4686612,Tre' Harris,WR,LAC,8.7,6.0
+2026,12,4686658,Mike Washington Jr.,RB,LV,1.9,0.0
+2026,12,4688380,Cam Ward,QB,TEN,24.42,0.0
+2026,12,4688813,Josh Downs,WR,KC,1.8,1.0
+2026,12,4689114,Jaxson Dart,QB,NYG,0.0,0.0
+2026,12,4689936,Jake Bates,K,DET,5.5,0.0
+2026,12,4695404,Isaiah Davis,RB,NYJ,0.0,0.0
+2026,12,4695883,Jalen Coker,WR,CAR,25.2,6.0
+2026,12,4696044,Kaelon Black,RB,SF,0.6,0.0
+2026,12,4696981,Cam Skattebo,RB,NYG,6.8,1.0
+2026,12,4697745,Tyler Loop,K,BAL,0.0,0.0
+2026,12,4697815,Rachaad White,RB,WSH,2.1,1.0
+2026,12,4701936,Matthew Golden,WR,GB,4.4,1.0
+2026,12,4702555,Jonah Coleman,RB,DEN,11.2,8.0
+2026,12,4710714,De'Zhaun Stribling,WR,SF,0.0,0.0
+2026,12,4710855,Konata Mumpfield,WR,LAR,8.9,4.0
+2026,12,4711533,Ollie Gordon II,RB,MIA,14.8,7.0
+2026,12,4715355,Darius Cooper,WR,PHI,1.9,1.0
+2026,12,4723086,Colston Loveland,TE,CHI,-1.0,1.0
+2026,12,4723820,Omar Cooper Jr.,WR,NYJ,0.0,0.0
+2026,12,4819231,Kaleb Johnson,RB,GB,3.7,1.0
+2026,12,4832800,Denzel Boston,WR,CLE,0.0,0.0
+2026,12,4832955,Emmett Johnson,RB,KC,17.6,4.0
+2026,12,4837248,Fernando Mendoza,QB,LV,11.96,0.0
+2026,12,4869461,Trey Smack,K,GB,5.5,0.0
+2026,12,4869645,Caleb Douglas,WR,MIA,6.4,3.0
+2026,12,4869961,Chris Bell,WR,MIA,3.9,3.0
+2026,12,4870653,KC Concepcion,WR,CLE,8.8,5.0
+2026,12,4870795,Makai Lemon,WR,PHI,12.6,5.0
+2026,12,4870808,Jeremiyah Love,RB,ARI,0.0,0.0
+2026,12,4870847,Ja'Kobi Lane,WR,BAL,0.0,0.0
+2026,12,4871023,Carnell Tate,WR,TEN,18.1,8.0
+2026,12,4879194,Josh Cameron,WR,JAX,8.3,5.0
+2026,12,4880281,Jordyn Tyson,WR,NO,5.3,3.0
+2026,12,4882093,Bhayshul Tuten,RB,JAX,0.0,0.0
+2026,12,4883647,Elic Ayomanor,WR,TEN,9.8,2.0
+2026,12,4887558,Emanuel Wilson,RB,SEA,0.0,0.0
+2026,12,4890973,Ashton Jeanty,RB,LV,12.3,3.0
+2026,12,4912218,Cyrus Allen,WR,KC,2.4,1.0
+2026,12,4912274,Sione Vaki,RB,DET,2.5,2.0
+2026,12,5081397,Dylan Sampson,RB,CLE,4.6,3.0
+2026,12,5081432,Antonio Williams,WR,WSH,5.2,4.0
+2026,12,5082424,Dominic Zvada,K,NYG,7.0,0.0
+2026,12,5083076,Harold Fannin Jr.,TE,CLE,7.9,6.0
+2026,12,5083315,Kenyon Sadiq,TE,NYJ,1.9,2.0
+2026,12,5083754,Ryan Flournoy,WR,DAL,0.0,0.0
+2026,12,5123663,Isaac TeSlaa,WR,DET,0.0,0.0
