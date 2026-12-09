@@ -1,11 +1,11 @@
 season,week,team_id,team_name,projected,opp_id,opp_name,opp_projected,is_playoff
-2026,13,1,Rapidash to the Endzone,126.82,8,Team Rocket,102.9,False
-2026,13,2,Machampionship Bound,105.65,9,Who's That Puka-mon??,106.71,False
-2026,13,3,Nine tails is hot,110.41,10,Brock,139.48,False
-2026,13,4,Pickenschuuuuuuuuuu,101.87,7,J’Diglett Morgoones,134.56,False
-2026,13,5,This isnt my final Eveelotution,87.45,6,GottaCatchaBall,120.1,False
-2026,13,6,GottaCatchaBall,120.1,5,This isnt my final Eveelotution,87.45,False
-2026,13,7,J’Diglett Morgoones,134.56,4,Pickenschuuuuuuuuuu,101.87,False
-2026,13,8,Team Rocket,102.9,1,Rapidash to the Endzone,126.82,False
-2026,13,9,Who's That Puka-mon??,106.71,2,Machampionship Bound,105.65,False
-2026,13,10,Brock,139.48,3,Nine tails is hot,110.41,False
+2026,14,1,Rapidash to the Endzone,126.29,10,Brock,135.47,True
+2026,14,2,Machampionship Bound,101.69,7,J’Diglett Morgoones,141.02,True
+2026,14,3,Nine tails is hot,112.21,6,GottaCatchaBall,118.93,True
+2026,14,4,Pickenschuuuuuuuuuu,116.6,9,Who's That Puka-mon??,105.15,True
+2026,14,5,This isnt my final Eveelotution,90.92,8,Team Rocket,109.93,True
+2026,14,6,GottaCatchaBall,118.93,3,Nine tails is hot,112.21,True
+2026,14,7,J’Diglett Morgoones,141.02,2,Machampionship Bound,101.69,True
+2026,14,8,Team Rocket,109.93,5,This isnt my final Eveelotution,90.92,True
+2026,14,9,Who's That Puka-mon??,105.15,4,Pickenschuuuuuuuuuu,116.6,True
+2026,14,10,Brock,135.47,1,Rapidash to the Endzone,126.29,True
