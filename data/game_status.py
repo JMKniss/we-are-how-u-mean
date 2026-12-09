@@ -99,6 +99,27 @@ def _nfl():
                           "pip install -r requirements-build.txt")
 
 
+# nflverse's own copies. nfl-data-py reads schedules from habitatring.com,
+# which in December 2026 began redirecting to a 404, and its weekly rosters
+# call fetches the same schedule for an age column nothing here uses.
+_SCHEDULES = ("https://github.com/nflverse/nflverse-data/releases/download/"
+              "schedules/games.csv")
+_WEEKLY_ROSTERS = ("https://github.com/nflverse/nflverse-data/releases/download/"
+                   "weekly_rosters/roster_weekly_{}.parquet")
+
+
+def schedules(season: int) -> pd.DataFrame:
+    """nfl.import_schedules([season]), from nflverse rather than habitatring."""
+    s = pd.read_csv(_SCHEDULES)
+    return s[s["season"] == season].copy()
+
+
+def weekly_rosters(season: int) -> pd.DataFrame:
+    """nfl.import_weekly_rosters([season]) without its schedule lookup."""
+    r = pd.read_parquet(_WEEKLY_ROSTERS.format(season))
+    return r.rename(columns={"gsis_id": "player_id", "full_name": "player_name"})
+
+
 def _participation(season: int) -> pd.DataFrame | None:
     try:
         p = pd.read_parquet(_PARTICIPATION.format(season),
@@ -138,7 +159,7 @@ def get_game_status_df(season: int, boxscores: pd.DataFrame) -> pd.DataFrame:
     if box.empty:
         return pd.DataFrame()
 
-    ros = nfl.import_weekly_rosters([season])
+    ros = weekly_rosters(season)
     ros = ros[ros["game_type"] == "REG"].copy()
     ros["espn_id"] = pd.to_numeric(ros["espn_id"], errors="coerce")
     ros["jersey"] = pd.to_numeric(ros["jersey_number"], errors="coerce")
@@ -155,7 +176,7 @@ def get_game_status_df(season: int, boxscores: pd.DataFrame) -> pd.DataFrame:
     inj = inj[inj["game_type"] == "REG"]
     on_report = set(zip(inj["week"].astype(int), inj["gsis_id"]))
 
-    sched = nfl.import_schedules([season])
+    sched = schedules(season)
     sched = sched[sched["game_type"] == "REG"]
     teams_playing = {w: set(g["home_team"]) | set(g["away_team"])
                      for w, g in sched.groupby("week")}

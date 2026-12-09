@@ -185,7 +185,8 @@ def build_legacy_boxscores(season: int, roster_data: dict) -> pd.DataFrame:
     pbp = nfl.import_pbp_data([season], downcast=True)
     pbp = pbp[pbp["season_type"] == "REG"].copy()
 
-    sched = nfl.import_schedules([season])
+    from data.game_status import schedules
+    sched = schedules(season)
     sched = sched[sched["game_type"] == "REG"].copy()
 
     team_desc = nfl.import_team_desc()
